@@ -1,0 +1,53 @@
+{
+  "publishers": [
+    {
+      "id": 1,
+      "name": "Buried Giant Studios",
+      "slug": "buried-giant-studios",
+      "logo": null,
+      "url": "https://buriedgiant.com"
+    },
+    {
+      "id": 2,
+      "name": "Leder Games",
+      "slug": "leder-games",
+      "logo": null,
+      "url": "https://ledergames.com"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "publisher_id": 1,
+      "name": "Arcs",
+      "slug": "arcs",
+      "release_year": 2024,
+      "image": null,
+      "url": "https://buriedgiant.shop/products/arcs",
+      "bgg_rating": 8.00,
+      "bgg_url": "https://boardgamegeek.com/boardgame/359871/arcs"
+    },
+    {
+      "id": 2,
+      "publisher_id": 2,
+      "name": "Root",
+      "slug": "root",
+      "release_year": 2018,
+      "image": null,
+      "url": "https://ledergames.com/products/root-a-game-of-woodland-might-and-right",
+      "bgg_rating": 7.94,
+      "bgg_url": "https://boardgamegeek.com/boardgame/237182/root"
+    },
+    {
+      "id": 3,
+      "publisher_id": 1,
+      "name": "Oath: Chronicles of Empire and Exile",
+      "slug": "oath-chronicles-of-empire-and-exile",
+      "release_year": 2021,
+      "image": null,
+      "url": "https://buriedgiant.shop/products/oath-chronicles-of-empire-and-exile",
+      "bgg_rating": 7.73,
+      "bgg_url": "https://boardgamegeek.com/boardgame/291572/oath-chronicles-of-empire-and-exile"
+    }
+  ]
+}
