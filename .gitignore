@@ -1,0 +1,66 @@
+# Board Game CMS - Git Ignore
+
+# IDE and Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Node.js (optional, in case someone adds npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Build and distribution (optional)
+dist/
+build/
+*.min.js
+*.min.css
+
+# Local testing
+.env
+.env.local
+*.pem
+private-key.json
+
+# OS specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups
+*.bak
+*.backup
+*~
+*.tmp
+
+# Firebase emulator
+.firebase/
+.firebaserc
+
+# Compiled files (should not occur in this project)
+*.pyc
+*.pyo
+__pycache__/
+
+# Local development
+localhost*/
+test-data/
+temp/
+tmp/
+
+# IDE generated files
+.classpath
+.project
+.settings/
+*.class
+
+# Keep important files
+!.gitkeep
+!.gitattributes
